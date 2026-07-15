@@ -1,41 +1,83 @@
-*{
+* {
     padding: 0px;
     margin: 0px;
 }
-header{
+
+header {
     background-color: white;
     padding: 10px;
 }
-.top-part{
+
+.top-part {
     display: flex;
     justify-content: space-between;
     max-width: 1000px;
     margin: auto;
     padding: 5px 0px;
 }
-.middle-top ul{
-    display:flex;
+
+.middle-top ul {
+    display: flex;
     justify-content: space-between;
-    list-style:none;
+    list-style: none;
     gap: 10px;
     align-content: center;
     padding: 10px;
     font-size: 14px;
-      
+
 }
-.middle-top ul a{
-    text-decoration: none; 
+
+.middle-top ul a {
+    text-decoration: none;
     color: #575757;
 }
-.common-button{
-    background-color:#1D4ED8;
+
+.common-button {
+    background-color: #1D4ED8;
     padding: 14px 25px;
     color: white;
-    font-weight:200 ;
+    font-weight: 200;
     font-size: 10px;
     border-radius: 10px;
-    border: none;
+    border: none
+}
+
+.first-body {
+    background-image: url("assets/banner.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    margin: auto;
+
+}
+
+.msg {
+
+    text-align: center;
+    margin: 300px;
+    font-size: 20px;
+    color: white;
+    padding-top: 5px;
 
 
-    
+}
+
+.msg-2 {
+    margin: 20px;
+    height: 100px;
+    font-size: 15px;
+    color: rgb(184, 181, 181);
+
+
+
+}
+
+.msg button {
+    margin-top: 200px;
+    padding: 15px 40px;
+    font-size: 15px;
 }
