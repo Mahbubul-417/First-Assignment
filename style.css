@@ -46,7 +46,7 @@ header {
     background-image: url("assets/banner.jpg");
     background-size: cover;
     background-position: center;
-    height: 400px;
+    height: 500px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -80,4 +80,52 @@ header {
     margin-top: 200px;
     padding: 15px 40px;
     font-size: 15px;
+}
+
+.second-part{
+    margin-top: 50px;
+   
+    
+}
+
+.Speakers{
+    text-align: center;
+    margin-bottom: 30px;
+   
+    
+}
+.ceo{
+    margin-top: 20px;
+    margin-left: 150px;
+    display: grid;
+    grid-template-columns: repeat(2,2fr);
+    
+    
+    
+
+}
+.ceo img{
+    height: 250px;
+    width: 500px;
+    margin-bottom: 10px;
+}
+.sector{
+    font-size: 10px;
+    font-weight: 300;
+    color: #1D4ED8;
+    margin-bottom: 10px;  
+}
+.ceo-card h4{
+font-size: 20px;
+margin-bottom: 10px;
+}
+.designation{
+    font-size: 10px;
+    font-weight:200;
+    color: #575757;
+
+}
+.ceo-card{
+    margin-bottom: 40px;
+    
 }
