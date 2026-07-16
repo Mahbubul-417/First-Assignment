@@ -1,0 +1,1 @@
+I have made a page about development conference. It has a hero section, a speaker section and pricing section. make me another relevant section for that page. Make it simple but exciting.
